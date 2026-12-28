@@ -8,7 +8,7 @@
     { "value": "June 2025", "label": "Founded as a CEO & President Peer Network" },
     { "value": "5 Chapters", "label": "Across South Louisiana" },
     { "value": "Monthly", "label": "Peer-Led Executive Lunch Meetings" },
-    { "value": "June & Dec", "label": "Biannual All-Chapter Conferences" }
+    { "value": "June & Dec", "label": "All-Chapter Conferences" }
   ],
   "whoWeAre": {
     "eyebrow": "Who We Are",
@@ -36,7 +36,7 @@
     "cta": { "label": "View all chapters", "to": "/chapters" }
   },
   "conferenceCallout": {
-    "eyebrow": "Biannual Conferences",
+    "eyebrow": "All-Chapter Conferences",
     "title": "June and December bring every chapter together",
     "body": "June and December chapter meetings are replaced with all-chapter conferences. Members from every US LEG chapter gather for keynote speakers, panels, and cross-chapter executive networking. Current conference details are published on the shared US FEG and US LEG conference hub.",
     "primaryCta": { "label": "Conference overview", "to": "/conference" },
