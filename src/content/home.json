@@ -6,7 +6,7 @@
   "secondaryCta": { "label": "Explore Chapters", "to": "/chapters" },
   "stats": [
     { "value": "June 2025", "label": "Founded as a CEO & President Peer Network" },
-    { "value": "6 Chapters", "label": "Across Louisiana & Mississippi" },
+    { "value": "5 Chapters", "label": "Across South Louisiana" },
     { "value": "Monthly", "label": "Peer-Led Executive Lunch Meetings" },
     { "value": "June & Dec", "label": "Biannual All-Chapter Conferences" }
   ],
@@ -31,7 +31,7 @@
   },
   "chaptersPreview": {
     "eyebrow": "Active Chapters",
-    "title": "Six chapters across Louisiana and Mississippi",
+    "title": "Five chapters across South Louisiana",
     "intro": "Each chapter meets monthly over lunch. June and December chapter meetings are replaced with conferences attended by all chapters.",
     "cta": { "label": "View all chapters", "to": "/chapters" }
   },

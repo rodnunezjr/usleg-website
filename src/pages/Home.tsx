@@ -66,9 +66,9 @@ export default function Home() {
         title={home.chaptersPreview.title}
         intro={home.chaptersPreview.intro}
       >
-        <div className="grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div className="flex flex-wrap justify-center gap-4">
           {chapters.map((chapter, index) => (
-            <article key={chapter.id} className="card-arch p-6">
+            <article key={chapter.id} className="card-arch w-full p-6 sm:w-[calc(50%-0.5rem)] lg:w-[calc(33.333%-0.7rem)]">
               <div className="flex items-start justify-between gap-3">
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-gold">
                   {String(index + 1).padStart(2, '0')}

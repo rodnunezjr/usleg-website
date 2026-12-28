@@ -1,7 +1,7 @@
 {
   "eyebrow": "Chapters",
   "title": "Where US LEG meets",
-  "subtitle": "Six active chapters across Louisiana and Mississippi. Each chapter meets monthly over lunch. June and December chapter meetings are replaced with conferences attended by all chapters.",
+  "subtitle": "Five active chapters across South Louisiana. Each chapter meets monthly over lunch. June and December chapter meetings are replaced with conferences attended by all chapters.",
   "cadence": "Monthly lunch meetings. June and December chapter meetings are replaced by all-chapter conferences.",
   "inquireLabel": "Inquire About Joining",
   "chapters": [
@@ -39,13 +39,6 @@
       "shortName": "LFT",
       "region": "Louisiana",
       "summary": "The Lafayette chapter is a monthly peer forum for CEOs and Presidents in Acadiana."
-    },
-    {
-      "id": "hbg",
-      "name": "Hattiesburg",
-      "shortName": "HBG",
-      "region": "Mississippi",
-      "summary": "The Hattiesburg chapter extends the US LEG peer network into Mississippi, with monthly lunch meetings for CEOs and Presidents."
     }
   ]
 }

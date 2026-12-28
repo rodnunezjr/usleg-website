@@ -11,9 +11,12 @@ export default function Chapters() {
       <PageHero eyebrow={chaptersPage.eyebrow} title={chaptersPage.title} subtitle={chaptersPage.subtitle} />
       <Section tone="white">
         <p className="mb-10 max-w-3xl text-base leading-relaxed text-brand-slate sm:text-lg">{chaptersPage.cadence}</p>
-        <div className="grid gap-5 md:grid-cols-2">
+        <div className="flex flex-wrap justify-center gap-5">
           {chapters.map((chapter, index) => (
-            <article key={chapter.id} className="card-arch flex flex-col p-7">
+            <article
+              key={chapter.id}
+              className="card-arch flex w-full flex-col p-7 md:w-[calc(50%-0.625rem)] lg:w-[calc(33.333%-0.85rem)]"
+            >
               <div className="flex items-start justify-between gap-3">
                 <p className="text-xs font-semibold uppercase tracking-[0.18em] text-brand-gold">
                   {String(index + 1).padStart(2, '0')} · {chapter.shortName}
