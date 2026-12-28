@@ -24,12 +24,15 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
+      - run: npm run lint
       - run: npm run build
         env:
-          BASE_PATH: ${{ vars.BASE_PATH || '/' }}
+          # Use "/" once www.usleg.org is set as the custom domain in
+          # Settings → Pages. Until then the site lives at
+          # https://rodnunezjr.github.io/usleg-website/ and needs the repo prefix.
+          BASE_PATH: ${{ vars.BASE_PATH || '/usleg-website/' }}
           VITE_FORMSPREE_ID: ${{ vars.VITE_FORMSPREE_ID }}
-      - run: |
-          if [ -n "${{ vars.CUSTOM_DOMAIN }}" ]; then echo "${{ vars.CUSTOM_DOMAIN }}" > dist/CNAME; fi
+      - run: echo "www.usleg.org" > dist/CNAME
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
