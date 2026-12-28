@@ -1,0 +1,49 @@
+{
+  "eyebrow": "CEO & President Peer Network · Est. June 2025",
+  "heroTitle": "US Leadership Executive Group",
+  "heroText": "US LEG is a peer-level forum for CEOs and Presidents. Members meet monthly over lunch to discuss real business issues with their peers, share experience and knowledge, and keep every conversation practical.",
+  "primaryCta": { "label": "Learn More", "to": "/about-us" },
+  "secondaryCta": { "label": "Explore Chapters", "to": "/chapters" },
+  "stats": [
+    { "value": "June 2025", "label": "Founded as a CEO & President Peer Network" },
+    { "value": "6 Chapters", "label": "Across Louisiana & Mississippi" },
+    { "value": "Monthly", "label": "Peer-Led Executive Lunch Meetings" },
+    { "value": "June & Dec", "label": "Biannual All-Chapter Conferences" }
+  ],
+  "whoWeAre": {
+    "eyebrow": "Who We Are",
+    "title": "A confidential forum for chief executives",
+    "intro": "The US Leadership Executive Group began in June of 2025 as a networking group for CEO and President level members whose goal is to have a forum to discuss issues with their peers.",
+    "pillars": [
+      {
+        "title": "Exclusively CEO & President Peers",
+        "body": "A confidential, peer-level forum for chief executives and presidents to discuss real business issues."
+      },
+      {
+        "title": "Member-Guided Agenda",
+        "body": "Members choose the topics and speakers, keeping every discussion relevant and practical."
+      },
+      {
+        "title": "Lively Monthly Discussions",
+        "body": "Chapters meet monthly over lunch to share experiences, insights, and candid perspectives."
+      }
+    ]
+  },
+  "chaptersPreview": {
+    "eyebrow": "Active Chapters",
+    "title": "Six chapters across Louisiana and Mississippi",
+    "intro": "Each chapter meets monthly over lunch. June and December chapter meetings are replaced with conferences attended by all chapters.",
+    "cta": { "label": "View all chapters", "to": "/chapters" }
+  },
+  "conferenceCallout": {
+    "eyebrow": "Biannual Conferences",
+    "title": "June and December bring every chapter together",
+    "body": "June and December chapter meetings are replaced with all-chapter conferences. Members from every US LEG chapter gather for keynote speakers, panels, and cross-chapter executive networking. Current conference details are published on the shared US FEG and US LEG conference hub.",
+    "primaryCta": { "label": "Conference overview", "to": "/conference" },
+    "secondaryCta": { "label": "Current conference hub", "href": "https://www.usfeg.org/conference" }
+  },
+  "ctaBanner": {
+    "title": "Interested in joining US LEG or exploring a chapter?",
+    "cta": "Contact Us"
+  }
+}

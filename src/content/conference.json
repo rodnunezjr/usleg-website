@@ -1,0 +1,24 @@
+{
+  "eyebrow": "Conference",
+  "title": "Biannual all-chapter conferences",
+  "subtitle": "June and December chapter meetings are replaced with conferences attended by all US LEG chapters.",
+  "overview": "US LEG holds two all-chapter conferences each year, in June and December, in place of regular chapter meetings. These gatherings bring every chapter together for keynote speakers, panels, and cross-chapter executive networking.",
+  "points": [
+    {
+      "title": "Held in June and December",
+      "body": "The biannual conferences replace the regular June and December chapter lunch meetings."
+    },
+    {
+      "title": "Attended by all chapters",
+      "body": "Members from Greater New Orleans, GNO Downtown, Northshore, Greater Baton Rouge, Lafayette, and Hattiesburg gather as one peer network."
+    },
+    {
+      "title": "Shared with US FEG",
+      "body": "US LEG conferences are held alongside US Financial Executive Group. Current dates, agendas, and registration details are published on the shared conference hub."
+    }
+  ],
+  "hubCta": {
+    "label": "View the current conference",
+    "href": "https://www.usfeg.org/conference"
+  }
+}

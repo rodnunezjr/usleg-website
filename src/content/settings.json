@@ -1,0 +1,29 @@
+{
+  "siteName": "US Leadership Executive Group",
+  "shortName": "US LEG",
+  "tagline": "A peer-level forum for CEOs and Presidents",
+  "logo": "/logo.png",
+  "logoAlt": "US LEG — US Leadership Executive Group",
+  "contact": {
+    "phone": "504-220-3166",
+    "phoneHref": "tel:5042203166",
+    "email": "rod@usleg.org",
+    "address": "1544 Stillwater Dr, Mandeville, LA 70471"
+  },
+  "externalLinks": {
+    "memberSiteLabel": "Member Login",
+    "memberSite": "https://members.usleg.org",
+    "sisterNetworkLabel": "US FEG",
+    "sisterNetwork": "https://www.usfeg.org/",
+    "conferenceHub": "https://www.usfeg.org/conference"
+  },
+  "aboutBlurb": "US LEG is a confidential, peer-level forum for CEOs and Presidents. Members meet monthly over lunch to discuss real business issues, and the members themselves guide the topics and speakers.",
+  "contactFormIntro": "Interested in joining US LEG or exploring a chapter? Send a note and we will get back to you.",
+  "copyright": "© 2026 US Leadership Executive Group. All rights reserved.",
+  "nav": [
+    { "label": "Home", "to": "/", "show": true },
+    { "label": "About Us", "to": "/about-us", "show": true },
+    { "label": "Chapters", "to": "/chapters", "show": true },
+    { "label": "Conference", "to": "/conference", "show": true }
+  ]
+}

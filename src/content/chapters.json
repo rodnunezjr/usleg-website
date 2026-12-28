@@ -1,0 +1,51 @@
+{
+  "eyebrow": "Chapters",
+  "title": "Where US LEG meets",
+  "subtitle": "Six active chapters across Louisiana and Mississippi. Each chapter meets monthly over lunch. June and December chapter meetings are replaced with conferences attended by all chapters.",
+  "cadence": "Monthly lunch meetings. June and December chapter meetings are replaced by all-chapter conferences.",
+  "inquireLabel": "Inquire About Joining",
+  "chapters": [
+    {
+      "id": "gno",
+      "name": "Greater New Orleans",
+      "shortName": "GNO",
+      "region": "Louisiana",
+      "summary": "The Greater New Orleans chapter brings together CEOs and Presidents from across the New Orleans area for monthly peer lunch meetings."
+    },
+    {
+      "id": "gno-downtown",
+      "name": "GNO Downtown",
+      "shortName": "GNO Downtown",
+      "region": "Louisiana",
+      "summary": "The GNO Downtown chapter is a CEO and President peer forum serving downtown New Orleans, meeting monthly over lunch."
+    },
+    {
+      "id": "northshore",
+      "name": "Northshore",
+      "shortName": "Northshore",
+      "region": "Louisiana",
+      "summary": "The Northshore chapter serves CEOs and Presidents on the north shore of Lake Pontchartrain with monthly peer lunch meetings."
+    },
+    {
+      "id": "gbr",
+      "name": "Greater Baton Rouge",
+      "shortName": "GBR",
+      "region": "Louisiana",
+      "summary": "The Greater Baton Rouge chapter gathers CEOs and Presidents from the capital region for monthly peer lunch meetings."
+    },
+    {
+      "id": "lft",
+      "name": "Lafayette",
+      "shortName": "LFT",
+      "region": "Louisiana",
+      "summary": "The Lafayette chapter is a monthly peer forum for CEOs and Presidents in Acadiana."
+    },
+    {
+      "id": "hbg",
+      "name": "Hattiesburg",
+      "shortName": "HBG",
+      "region": "Mississippi",
+      "summary": "The Hattiesburg chapter extends the US LEG peer network into Mississippi, with monthly lunch meetings for CEOs and Presidents."
+    }
+  ]
+}
