@@ -30,4 +30,4 @@ Set `VITE_FORMSPREE_ID` to send inquiries through Formspree. When it is unset, t
 
 ## Static hosting
 
-The production build copies `index.html` to `404.html` so client-side routes work on GitHub Pages and similar static hosts. Set `BASE_PATH` when the site is served from a project subdirectory.
+The production build prerenders `/`, `/about-us`, `/chapters`, and `/conference` to HTML files so those URLs return HTTP 200 on GitHub Pages. Each inner route is written as both `route.html` and `route/index.html`. `404.html` remains the fallback for unknown paths. Set `BASE_PATH` when the site is served from a project subdirectory.
